@@ -1,1 +1,4 @@
-![](https://dbdiagram.io/d/SaltSprayTrails-663176e15b24a634d036bbc1)
+![Database Schema](https://github.com/sydneybg/saltspraytrails/blob/main/images/DB_Schema.png)
+
+
+
