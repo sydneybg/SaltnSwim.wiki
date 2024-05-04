@@ -1,1 +1,1 @@
-![Database Schema](DB_Schema.png)
+![Database Schema](images/DB_Schema.png)
