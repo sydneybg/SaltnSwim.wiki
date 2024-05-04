@@ -1,1 +1,1 @@
-![Database Schema](images/DB_Schema.png)
+![](https://dbdiagram.io/d/SaltSprayTrails-663176e15b24a634d036bbc1)
