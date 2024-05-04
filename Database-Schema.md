@@ -1,1 +1,1 @@
-<img src="../images/DB_Schema.png" width=800 height=800>
+![Database Schema](DB_Schema.png)
